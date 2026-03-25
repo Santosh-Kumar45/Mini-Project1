@@ -1,0 +1,178 @@
+* {
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    /* background-color: gray; */
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    height: 1000px;
+    width: 2000px;
+}
+
+.container2 {
+
+    margin-right: 25px;
+
+    background-color: rgb(245, 252, 244);
+    height: 830px;
+    width: 1000px;
+    text-align: center;
+
+}
+
+.box1 {
+    height: 670px;
+    width: 600px;
+    background-color: white;
+    margin-left: 200px;
+    /* border: 3px solid rgba(6, 24, 225, 0.553); */
+    border-radius: 7px;
+    text-align: left;
+    /* box-shadow: .5px .5px 8px 0px; */
+
+}
+
+#focus1 {
+    font-size: 2.5rem;
+    font-weight: 2000;
+}
+
+.text-green1 {
+    color: green;
+}
+
+.text-brown1 {
+    color: rgb(56, 37, 37);
+}
+
+.head-text1 {
+    display: flex;
+}
+
+h1 {
+    font: weight 5000px;
+    margin-left: 15px;
+
+}
+
+
+.sun-logo1 {
+    height: 60px;
+    width: 60px;
+    margin-top: 8px;
+    margin-left: 4px;
+}
+
+h6 {
+    margin-left: 15px;
+    font-size: 16px;
+    color: rgba(11, 11, 11, 0.43);
+}
+
+
+.progress-bar {
+    height: 30px;
+    background-color: rgb(72, 163, 0, 0.1);
+    border-radius: 15px;
+    margin-bottom: 20px;
+    width: 550px;
+    margin-left: 15px;
+}
+
+.progress-value {
+    height: 100%;
+    width: 60%;
+    background-color: #48A300;
+    border-radius: 15px;
+    font-weight: 500;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    color: #EEFFE0;
+    padding-left: 20px;
+}
+
+
+h6 span {
+    color: rgb(234, 91, 91);
+    font-size: 13px;
+    width: 300px;
+}
+
+.text-box1 {
+
+    width: 550px;
+    height: 52px;
+    margin-left: 15px;
+    border-radius: 10px;
+    border-color: transparent;
+    background-color: transparent;
+    /* text-align: center; */
+    display: flex;
+    border: 2px solid rgb(230, 235, 237);
+    margin-bottom: 24px;
+}
+
+.error-level{
+    color: red;
+    font-size: 12px;
+    margin-top: 4px;
+    margin-left: 20px;
+}
+
+.add-text1 {
+    margin-left: 1px;
+    height: 25px;
+    width: 450px;
+    margin-top: 12px;
+    margin-left: 5px;
+    background-color: transparent;
+    border: transparent;
+    font-size: 16px;
+    /* font-weight: bold; */
+    outline: none;
+
+}
+
+
+
+#check-btn1 {
+    margin-top: 15px;
+    width: 20px;
+    height: 20px;
+    border: 2px solid rgb(230, 235, 237);
+    margin-left: 5px;
+    border-radius: 50px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.footer-text1 {
+    height: 20px;
+    width: 400px;
+
+    font-weight: bold;
+    font-size: large;
+    color: rgba(0, 0, 0, 0.814);
+    text-align: center;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+
+.footer-love1 {
+    margin-top: 60px;
+    text-align: center;
+
+}
+
+.footer-love1 h5 {
+    font-weight: 10px;
+    color: rgb(101, 96, 96);
+    font-size: 12px;
+
+}
